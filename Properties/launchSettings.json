@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Session4": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
